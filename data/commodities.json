@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T09:02:50Z",
+  "generated_utc": "2026-12-01T09:16:24Z",
   "status": "ok",
   "stale_instruments": [],
   "missing_instruments": [],
@@ -7,9 +7,9 @@
     "corn": {
       "label": "Corn",
       "unit": "$/bu",
-      "price": 4.5675,
+      "price": 4.57,
       "prev_close": 4.63,
-      "change_pct": -1.35,
+      "change_pct": -1.3,
       "as_of": "2026-12-01",
       "price_type": "last",
       "contract": "Corn (Mar'27)",
@@ -20,9 +20,9 @@
     "soybeans": {
       "label": "Soybeans",
       "unit": "$/bu",
-      "price": 12.555,
+      "price": 12.5525,
       "prev_close": 12.6625,
-      "change_pct": -0.85,
+      "change_pct": -0.87,
       "as_of": "2026-12-01",
       "price_type": "last",
       "contract": "Soybeans (Jan'27)",
@@ -33,9 +33,9 @@
     "wheat": {
       "label": "Wheat",
       "unit": "$/bu",
-      "price": 5.915,
+      "price": 5.9125,
       "prev_close": 5.91,
-      "change_pct": 0.08,
+      "change_pct": 0.04,
       "as_of": "2026-12-01",
       "price_type": "last",
       "contract": "Wheat (Mar'27)",
@@ -46,9 +46,9 @@
     "wti": {
       "label": "WTI Crude",
       "unit": "$/bbl",
-      "price": 83.65,
+      "price": 83.34,
       "prev_close": 83.08,
-      "change_pct": 0.69,
+      "change_pct": 0.31,
       "as_of": "2026-12-01",
       "price_type": "last",
       "contract": "WTI Crude (Jan'27)",
@@ -59,9 +59,9 @@
     "rbob": {
       "label": "RBOB Gasoline",
       "unit": "$/gal",
-      "price": 2.4674,
+      "price": 2.4638,
       "prev_close": 2.4439,
-      "change_pct": 0.96,
+      "change_pct": 0.81,
       "as_of": "2026-12-01",
       "price_type": "last",
       "contract": "RBOB Gas (Jan'27)",
@@ -72,9 +72,9 @@
     "heating_oil": {
       "label": "Heating Oil",
       "unit": "$/gal",
-      "price": 3.6605,
+      "price": 3.6531,
       "prev_close": 3.7145,
-      "change_pct": -1.45,
+      "change_pct": -1.65,
       "as_of": "2026-12-01",
       "price_type": "last",
       "contract": "ULSD Heating Oil (Jan'27)",
@@ -84,13 +84,13 @@
     }
   },
   "crack_321": {
-    "value": 36.68,
+    "value": 36.79,
     "prev": 37.35,
-    "change": -0.67,
+    "change": -0.56,
     "unit": "$/bbl",
     "formula": "(2*RBOB*42 + 1*HO*42 - 3*WTI) / 3",
     "direction": "narrowing",
-    "change_pct": -1.79,
+    "change_pct": -1.5,
     "stale": false
   },
   "context": {
@@ -103,11 +103,11 @@
     "range_percentile_1y": {
       "corn": 56.0,
       "soybeans": 84.0,
-      "wheat": 40.0,
-      "wti": 48.0,
+      "wheat": 39.0,
+      "wti": 46.0,
       "rbob": 31.0,
       "heating_oil": 42.0,
-      "crack_321": 29.0,
+      "crack_321": 30.0,
       "grain_index": 60.0
     },
     "crack_321_1y_range": [
@@ -115,10 +115,10 @@
       75.31
     ],
     "grain_index_chg_20d_pct": 0.82,
-    "crack_chg_20d_usd": -9.97,
+    "crack_chg_20d_usd": -9.86,
     "grain_move_z": -0.02,
-    "crack_move_z": -1.03,
-    "divergence_z": 1.01,
+    "crack_move_z": -1.02,
+    "divergence_z": 1.0,
     "divergence_flag": false,
     "divergence_note": "Each side's 20-trading-day move is scored against its own past-year distribution (grain index in %, crack spread in $/bbl). divergence_z = grain_move_z - crack_move_z: positive = grains running hotter than refining margins (ag-led pressure), negative = energy-led. |divergence_z| >= 2 is flagged.",
     "corr_60d_daily_changes": 0.02
