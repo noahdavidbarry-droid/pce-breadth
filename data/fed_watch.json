@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-01T09:16:29Z",
-  "as_of_date_et": "2026-12-01",
+  "generated_utc": "2026-12-02T15:44:48Z",
+  "as_of_date_et": "2026-12-02",
   "source": "federalreserve.gov",
   "errors": {},
   "recent_appearances_14d": [],
@@ -17,11 +17,11 @@
   "warsh_testimony_90d": [],
   "press_releases_7d": [
     {
-      "date": "2026-11-25",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "description": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "category": "Banking and Consumer Regulatory Policy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
+      "date": "2026-12-01",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "category": "Other Announcements",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
     },
     {
       "date": "2026-11-25",
@@ -31,11 +31,11 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
     },
     {
-      "date": "2026-11-24",
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "description": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "category": "Monetary Policy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+      "date": "2026-11-25",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "description": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "category": "Banking and Consumer Regulatory Policy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
     }
   ],
   "next_fomc_meetings": [
@@ -59,6 +59,6 @@
     }
   ],
   "fomc_meetings_parsed": 59,
-  "days_to_next_fomc": 7,
+  "days_to_next_fomc": 6,
   "status": "ok"
 }
