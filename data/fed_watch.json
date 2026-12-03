@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-02T15:57:17Z",
-  "as_of_date_et": "2026-12-02",
+  "generated_utc": "2026-12-03T20:16:39Z",
+  "as_of_date_et": "2026-12-03",
   "source": "federalreserve.gov",
   "errors": {},
   "recent_appearances_14d": [],
@@ -22,20 +22,6 @@
       "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
       "category": "Other Announcements",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "description": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "category": "Banking and Consumer Regulatory Policy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "description": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "category": "Banking and Consumer Regulatory Policy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
     }
   ],
   "next_fomc_meetings": [
@@ -59,6 +45,6 @@
     }
   ],
   "fomc_meetings_parsed": 59,
-  "days_to_next_fomc": 6,
+  "days_to_next_fomc": 5,
   "status": "ok"
 }
