@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-03T20:26:29Z",
-  "as_of_date_et": "2026-12-03",
+  "generated_utc": "2026-12-05T02:00:17Z",
+  "as_of_date_et": "2026-12-04",
   "source": "federalreserve.gov",
   "errors": {},
   "recent_appearances_14d": [],
@@ -16,6 +16,13 @@
   ],
   "warsh_testimony_90d": [],
   "press_releases_7d": [
+    {
+      "date": "2026-12-04",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "description": "Federal Reserve Board announces approval of application by First Bancorp",
+      "category": "Orders on Banking Applications",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+    },
     {
       "date": "2026-12-01",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
@@ -45,6 +52,6 @@
     }
   ],
   "fomc_meetings_parsed": 59,
-  "days_to_next_fomc": 5,
+  "days_to_next_fomc": 4,
   "status": "ok"
 }
