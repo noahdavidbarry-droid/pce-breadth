@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-09T04:33:57Z",
-  "as_of_date_et": "2026-12-08",
+  "generated_utc": "2026-12-10T08:30:49Z",
+  "as_of_date_et": "2026-12-10",
   "source": "federalreserve.gov",
   "errors": {},
   "recent_appearances_14d": [],
@@ -17,27 +17,28 @@
   "warsh_testimony_90d": [],
   "press_releases_7d": [
     {
+      "date": "2026-12-09",
+      "title": "Federal Reserve issues FOMC statement",
+      "description": "Federal Reserve issues FOMC statement",
+      "category": "Monetary Policy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "category": "Monetary Policy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
       "date": "2026-12-04",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "description": "Federal Reserve Board announces approval of application by First Bancorp",
       "category": "Orders on Banking Applications",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
-      "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
-      "category": "Other Announcements",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
     }
   ],
   "next_fomc_meetings": [
-    {
-      "start": "2026-12-08",
-      "end": "2026-12-09",
-      "with_projections": true,
-      "label": "December 8-9"
-    },
     {
       "start": "2027-01-25",
       "end": "2027-01-26",
@@ -49,9 +50,15 @@
       "end": "2027-01-27",
       "with_projections": false,
       "label": "January 26-27"
+    },
+    {
+      "start": "2027-03-16",
+      "end": "2027-03-17",
+      "with_projections": false,
+      "label": "March 16-17"
     }
   ],
   "fomc_meetings_parsed": 59,
-  "days_to_next_fomc": 0,
+  "days_to_next_fomc": 46,
   "status": "ok"
 }
