@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-10T08:44:21Z",
-  "as_of_date_et": "2026-12-10",
+  "generated_utc": "2026-12-11T09:49:51Z",
+  "as_of_date_et": "2026-12-11",
   "source": "federalreserve.gov",
   "errors": {},
   "recent_appearances_14d": [],
@@ -16,6 +16,13 @@
   ],
   "warsh_testimony_90d": [],
   "press_releases_7d": [
+    {
+      "date": "2026-12-10",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "description": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "category": "Banking and Consumer Regulatory Policy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
     {
       "date": "2026-12-09",
       "title": "Federal Reserve issues FOMC statement",
@@ -54,11 +61,11 @@
     {
       "start": "2027-03-16",
       "end": "2027-03-17",
-      "with_projections": false,
+      "with_projections": true,
       "label": "March 16-17"
     }
   ],
   "fomc_meetings_parsed": 59,
-  "days_to_next_fomc": 46,
+  "days_to_next_fomc": 45,
   "status": "ok"
 }
