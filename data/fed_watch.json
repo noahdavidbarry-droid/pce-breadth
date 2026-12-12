@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-11T09:59:17Z",
-  "as_of_date_et": "2026-12-11",
+  "generated_utc": "2026-12-12T10:15:26Z",
+  "as_of_date_et": "2026-12-12",
   "source": "federalreserve.gov",
   "errors": {},
   "recent_appearances_14d": [],
@@ -16,6 +16,13 @@
   ],
   "warsh_testimony_90d": [],
   "press_releases_7d": [
+    {
+      "date": "2026-12-11",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "category": "Enforcement Actions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+    },
     {
       "date": "2026-12-10",
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -36,13 +43,6 @@
       "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "category": "Monetary Policy",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "description": "Federal Reserve Board announces approval of application by First Bancorp",
-      "category": "Orders on Banking Applications",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
     }
   ],
   "next_fomc_meetings": [
@@ -66,6 +66,6 @@
     }
   ],
   "fomc_meetings_parsed": 59,
-  "days_to_next_fomc": 45,
+  "days_to_next_fomc": 44,
   "status": "ok"
 }
