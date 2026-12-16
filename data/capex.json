@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T14:54:42Z",
+  "generated_utc": "2026-12-16T08:58:41Z",
   "source": "SEC EDGAR XBRL company facts (10-Q/10-K cash flow: purchases of property & equipment)",
   "status": "ok",
   "errors": {},
@@ -347,15 +347,16 @@
         "ttm_yoy_pct": 93.5,
         "quarters_since_peak": 0
       },
-      "newest_quarter": "2026Q3",
+      "newest_quarter": "2026Q4",
       "newest_quarter_reported_by": [
+        "ORCL"
+      ],
+      "newest_quarter_pending": [
         "MSFT",
         "GOOGL",
         "AMZN",
-        "META",
-        "ORCL"
-      ],
-      "newest_quarter_pending": []
+        "META"
+      ]
     }
   },
   "companies": {
@@ -998,38 +999,27 @@
     "ORCL": {
       "name": "Oracle",
       "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
-      "latest_quarter": "2026Q3",
-      "latest_period_end": "2026-08-31",
-      "latest_filed": "2026-09-11",
-      "new_since_last_run": false,
+      "latest_quarter": "2026Q4",
+      "latest_period_end": "2026-11-30",
+      "latest_filed": "2026-12-15",
+      "new_since_last_run": true,
       "latest": {
-        "quarter": "2026Q3",
-        "capex_bn": 28.5,
-        "yoy_pct": 235.2,
-        "qoq_pct": 72.8,
-        "ttm_bn": 75.7,
-        "ttm_yoy_pct": 176.0,
-        "yoy_change_pp": 153.6,
-        "ttm_yoy_change_pp": 13.6,
-        "second_derivative": "accelerating"
+        "quarter": "2026Q4",
+        "capex_bn": 30.82,
+        "yoy_pct": 156.2,
+        "qoq_pct": 8.2,
+        "ttm_bn": 94.5,
+        "ttm_yoy_pct": 166.2,
+        "yoy_change_pp": -79.0,
+        "ttm_yoy_change_pp": -9.8,
+        "second_derivative": "decelerating"
       },
       "yoy_peak_last_12q": {
         "quarter": "2025Q3",
         "yoy_pct": 269.2,
-        "quarters_since_peak": 4
+        "quarters_since_peak": 5
       },
       "quarters": [
-        {
-          "quarter": "2023Q4",
-          "capex_bn": 1.08,
-          "yoy_pct": -55.6,
-          "qoq_pct": -17.8,
-          "ttm_bn": 6.9,
-          "ttm_yoy_pct": 3.8,
-          "yoy_change_pp": -32.0,
-          "ttm_yoy_change_pp": -56.6,
-          "second_derivative": "decelerating"
-        },
         {
           "quarter": "2024Q1",
           "capex_bn": 1.67,
@@ -1150,6 +1140,17 @@
           "yoy_change_pp": 153.6,
           "ttm_yoy_change_pp": 13.6,
           "second_derivative": "accelerating"
+        },
+        {
+          "quarter": "2026Q4",
+          "capex_bn": 30.82,
+          "yoy_pct": 156.2,
+          "qoq_pct": 8.2,
+          "ttm_bn": 94.5,
+          "ttm_yoy_pct": 166.2,
+          "yoy_change_pp": -79.0,
+          "ttm_yoy_change_pp": -9.8,
+          "second_derivative": "decelerating"
         }
       ],
       "stale": false
