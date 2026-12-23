@@ -1,6 +1,6 @@
 {
-  "month": "2026-10",
-  "prior_month": "2026-09",
+  "month": "2026-11",
+  "prior_month": "2026-10",
   "threshold_pct": 3.0,
   "weights_note": "Spending weights are each component's nominal PCE (BEA table 2.4.5U) in the latest month; the same weights are applied to the prior month.",
   "groups_note": "Core = excluding food (off-premises) and energy goods and services, matching BEA's 'PCE excluding food and energy'.",
@@ -14,53 +14,53 @@
     "all": {
       "3m": {
         "components": 222,
-        "above": 122,
-        "share": 55.0,
-        "weighted_share": 51.7,
-        "change_pp": 8.2,
-        "weighted_change_pp": 3.0
+        "above": 115,
+        "share": 51.8,
+        "weighted_share": 53.9,
+        "change_pp": -3.2,
+        "weighted_change_pp": 2.3
       },
       "6m": {
         "components": 222,
-        "above": 99,
-        "share": 44.6,
-        "weighted_share": 52.6,
-        "change_pp": -0.9,
-        "weighted_change_pp": -5.5
+        "above": 100,
+        "share": 45.0,
+        "weighted_share": 44.7,
+        "change_pp": 1.3,
+        "weighted_change_pp": -0.1
       },
       "12m": {
         "components": 222,
-        "above": 113,
-        "share": 50.9,
-        "weighted_share": 55.5,
-        "change_pp": 3.2,
-        "weighted_change_pp": -2.0
+        "above": 124,
+        "share": 55.9,
+        "weighted_share": 60.7,
+        "change_pp": 5.9,
+        "weighted_change_pp": 5.5
       }
     },
     "goods": {
       "3m": {
         "components": 98,
-        "above": 49,
-        "share": 50.0,
-        "weighted_share": 42.1,
-        "change_pp": 11.2,
-        "weighted_change_pp": 6.0
+        "above": 42,
+        "share": 42.9,
+        "weighted_share": 41.4,
+        "change_pp": -7.1,
+        "weighted_change_pp": -0.3
       },
       "6m": {
         "components": 98,
-        "above": 33,
-        "share": 33.7,
-        "weighted_share": 31.7,
-        "change_pp": 4.1,
-        "weighted_change_pp": -0.1
+        "above": 34,
+        "share": 34.7,
+        "weighted_share": 28.5,
+        "change_pp": 0.0,
+        "weighted_change_pp": -2.8
       },
       "12m": {
         "components": 98,
-        "above": 39,
-        "share": 39.8,
-        "weighted_share": 40.4,
+        "above": 45,
+        "share": 45.9,
+        "weighted_share": 46.3,
         "change_pp": 6.1,
-        "weighted_change_pp": 5.2
+        "weighted_change_pp": 6.2
       }
     },
     "services": {
@@ -68,77 +68,77 @@
         "components": 124,
         "above": 73,
         "share": 58.9,
-        "weighted_share": 56.0,
-        "change_pp": 5.7,
-        "weighted_change_pp": 1.8
+        "weighted_share": 59.3,
+        "change_pp": 0.0,
+        "weighted_change_pp": 3.4
       },
       "6m": {
         "components": 124,
         "above": 66,
         "share": 53.2,
-        "weighted_share": 61.7,
-        "change_pp": -4.9,
-        "weighted_change_pp": -7.9
+        "weighted_share": 51.7,
+        "change_pp": 2.4,
+        "weighted_change_pp": 1.0
       },
       "12m": {
         "components": 124,
-        "above": 74,
-        "share": 59.7,
-        "weighted_share": 62.1,
-        "change_pp": 0.8,
-        "weighted_change_pp": -5.2
+        "above": 79,
+        "share": 63.7,
+        "weighted_share": 67.0,
+        "change_pp": 5.6,
+        "weighted_change_pp": 5.1
       }
     },
     "core": {
       "3m": {
         "components": 194,
-        "above": 108,
-        "share": 55.7,
-        "weighted_share": 51.5,
-        "change_pp": 7.2,
-        "weighted_change_pp": 1.3
+        "above": 99,
+        "share": 51.0,
+        "weighted_share": 52.2,
+        "change_pp": -4.7,
+        "weighted_change_pp": 0.8
       },
       "6m": {
         "components": 194,
-        "above": 90,
-        "share": 46.4,
-        "weighted_share": 54.8,
-        "change_pp": 0.5,
-        "weighted_change_pp": -4.5
+        "above": 88,
+        "share": 45.4,
+        "weighted_share": 46.3,
+        "change_pp": 0.6,
+        "weighted_change_pp": 0.1
       },
       "12m": {
         "components": 194,
-        "above": 100,
-        "share": 51.5,
-        "weighted_share": 55.4,
-        "change_pp": 3.0,
-        "weighted_change_pp": -2.3
+        "above": 109,
+        "share": 56.2,
+        "weighted_share": 59.9,
+        "change_pp": 5.7,
+        "weighted_change_pp": 4.7
       }
     },
     "food": {
       "3m": {
         "components": 22,
-        "above": 9,
-        "share": 40.9,
-        "weighted_share": 31.9,
-        "change_pp": 13.6,
-        "weighted_change_pp": 9.7
+        "above": 11,
+        "share": 50.0,
+        "weighted_share": 54.7,
+        "change_pp": 9.1,
+        "weighted_change_pp": 22.8
       },
       "6m": {
         "components": 22,
-        "above": 5,
-        "share": 22.7,
-        "weighted_share": 19.7,
-        "change_pp": -9.1,
-        "weighted_change_pp": -2.3
+        "above": 9,
+        "share": 40.9,
+        "weighted_share": 45.0,
+        "change_pp": 13.6,
+        "weighted_change_pp": 25.3
       },
       "12m": {
         "components": 22,
-        "above": 7,
-        "share": 31.8,
-        "weighted_share": 30.5,
-        "change_pp": 0.0,
-        "weighted_change_pp": 0.5
+        "above": 9,
+        "share": 40.9,
+        "weighted_share": 49.3,
+        "change_pp": 9.1,
+        "weighted_change_pp": 18.8
       }
     },
     "energy": {
@@ -146,113 +146,283 @@
         "components": 6,
         "above": 5,
         "share": 83.3,
-        "weighted_share": 91.8,
-        "change_pp": 16.6,
-        "weighted_change_pp": 32.2
+        "weighted_share": 91.6,
+        "change_pp": 0.0,
+        "weighted_change_pp": 0.0
       },
       "6m": {
         "components": 6,
-        "above": 4,
-        "share": 66.7,
-        "weighted_share": 59.6,
-        "change_pp": -16.6,
-        "weighted_change_pp": -32.2
+        "above": 3,
+        "share": 50.0,
+        "weighted_share": 5.2,
+        "change_pp": -16.7,
+        "weighted_change_pp": -53.0
       },
       "12m": {
         "components": 6,
         "above": 6,
         "share": 100.0,
         "weighted_share": 100.0,
-        "change_pp": 16.7,
-        "weighted_change_pp": 0.7
+        "change_pp": 0.0,
+        "weighted_change_pp": 0.0
       }
     }
   },
   "crossings_vs_prior": {
     "6m": {
-      "entered_count": 16,
-      "exited_count": 18,
-      "entered_weight_pct": 3.8,
-      "exited_weight_pct": 9.3,
+      "entered_count": 18,
+      "exited_count": 15,
+      "entered_weight_pct": 5.5,
+      "exited_weight_pct": 5.7,
       "entered": [
         {
-          "line": 212,
-          "description": "Amusement parks, campgrounds, and related recreational services",
-          "group": "core/services",
-          "weight_pct": 0.41,
-          "rate_now": 4.4,
-          "rate_prior": 1.5
+          "line": 95,
+          "description": "Food products, not elsewhere classified",
+          "group": "food/goods",
+          "weight_pct": 1.15,
+          "rate_now": 4.2,
+          "rate_prior": 2.0
         },
         {
-          "line": 211,
-          "description": "Membership clubs and participant sports centers",
+          "line": 299,
+          "description": "Legal services",
           "group": "core/services",
-          "weight_pct": 0.39,
-          "rate_now": 5.3,
-          "rate_prior": 2.4
+          "weight_pct": 0.8,
+          "rate_now": 5.4,
+          "rate_prior": -0.2
         },
         {
-          "line": 129,
-          "description": "Flowers, seeds, and potted plants",
+          "line": 250,
+          "description": "Hotels and motels",
+          "group": "core/services",
+          "weight_pct": 0.75,
+          "rate_now": 9.1,
+          "rate_prior": -0.1
+        },
+        {
+          "line": 271,
+          "description": "Life insurance (110)",
+          "group": "core/services",
+          "weight_pct": 0.57,
+          "rate_now": 3.7,
+          "rate_prior": 2.3
+        },
+        {
+          "line": 77,
+          "description": "Cereals",
+          "group": "food/goods",
+          "weight_pct": 0.37,
+          "rate_now": 3.5,
+          "rate_prior": 0.4
+        },
+        {
+          "line": 26,
+          "description": "Clocks, lamps, lighting fixtures, and other household decorative items",
           "group": "core/goods",
-          "weight_pct": 0.38,
-          "rate_now": 7.4,
-          "rate_prior": 0.0
+          "weight_pct": 0.31,
+          "rate_now": 4.2,
+          "rate_prior": -3.5
+        },
+        {
+          "line": 70,
+          "description": "Luggage and similar personal items (part of 119)",
+          "group": "core/goods",
+          "weight_pct": 0.25,
+          "rate_now": 4.3,
+          "rate_prior": 1.0
+        },
+        {
+          "line": 82,
+          "description": "Other meats",
+          "group": "food/goods",
+          "weight_pct": 0.22,
+          "rate_now": 4.5,
+          "rate_prior": 0.5
+        },
+        {
+          "line": 93,
+          "description": "Processed fruits and vegetables",
+          "group": "food/goods",
+          "weight_pct": 0.22,
+          "rate_now": 3.3,
+          "rate_prior": 1.8
+        },
+        {
+          "line": 332,
+          "description": "Other household services",
+          "group": "core/services",
+          "weight_pct": 0.19,
+          "rate_now": 5.0,
+          "rate_prior": 1.3
+        },
+        {
+          "line": 328,
+          "description": "Domestic services",
+          "group": "core/services",
+          "weight_pct": 0.17,
+          "rate_now": 3.7,
+          "rate_prior": -1.9
+        },
+        {
+          "line": 89,
+          "description": "Fats and oils",
+          "group": "food/goods",
+          "weight_pct": 0.15,
+          "rate_now": 7.8,
+          "rate_prior": 1.2
+        }
+      ],
+      "exited": [
+        {
+          "line": 115,
+          "description": "Gasoline and other motor fuel",
+          "group": "energy/goods",
+          "weight_pct": 2.03,
+          "rate_now": -14.7,
+          "rate_prior": 15.3
+        },
+        {
+          "line": 175,
+          "description": "Dental services (45)",
+          "group": "core/services",
+          "weight_pct": 0.91,
+          "rate_now": 1.6,
+          "rate_prior": 6.3
+        },
+        {
+          "line": 227,
+          "description": "Casino gambling",
+          "group": "core/services",
+          "weight_pct": 0.75,
+          "rate_now": 1.9,
+          "rate_prior": 3.1
+        },
+        {
+          "line": 112,
+          "description": "Shoes and other footwear",
+          "group": "core/goods",
+          "weight_pct": 0.58,
+          "rate_now": -0.3,
+          "rate_prior": 4.2
         },
         {
           "line": 30,
           "description": "Major household appliances",
           "group": "core/goods",
           "weight_pct": 0.36,
-          "rate_now": 4.3,
-          "rate_prior": 1.7
-        },
-        {
-          "line": 231,
-          "description": "Veterinary and other services for pets",
-          "group": "core/services",
-          "weight_pct": 0.36,
-          "rate_now": 3.5,
-          "rate_prior": 2.3
+          "rate_now": 1.7,
+          "rate_prior": 4.3
         },
         {
           "line": 94,
           "description": "Sugar and sweets",
           "group": "food/goods",
           "weight_pct": 0.35,
-          "rate_now": 5.0,
-          "rate_prior": 1.4
+          "rate_now": 1.5,
+          "rate_prior": 5.0
         },
         {
-          "line": 133,
-          "description": "Household paper products",
-          "group": "core/goods",
-          "weight_pct": 0.29,
-          "rate_now": 3.1,
-          "rate_prior": -0.2
-        },
-        {
-          "line": 36,
-          "description": "Tools, hardware, and supplies",
-          "group": "core/goods",
-          "weight_pct": 0.24,
-          "rate_now": 3.6,
-          "rate_prior": -1.6
-        },
-        {
-          "line": 216,
-          "description": "Spectator sports",
+          "line": 228,
+          "description": "Lotteries",
           "group": "core/services",
-          "weight_pct": 0.22,
-          "rate_now": 7.0,
-          "rate_prior": 0.5
+          "weight_pct": 0.23,
+          "rate_now": 1.9,
+          "rate_prior": 3.1
         },
         {
           "line": 132,
           "description": "Household cleaning products",
           "group": "core/goods",
           "weight_pct": 0.19,
-          "rate_now": 4.5,
+          "rate_now": 3.0,
+          "rate_prior": 4.5
+        },
+        {
+          "line": 303,
+          "description": "Other personal business services",
+          "group": "core/services",
+          "weight_pct": 0.12,
+          "rate_now": -0.3,
+          "rate_prior": 3.1
+        },
+        {
+          "line": 267,
+          "description": "Mutual fund sales charges",
+          "group": "core/services",
+          "weight_pct": 0.06,
+          "rate_now": -2.0,
+          "rate_prior": 3.7
+        },
+        {
+          "line": 233,
+          "description": "Maintenance and repair of recreational vehicles and sports equipment",
+          "group": "core/services",
+          "weight_pct": 0.04,
+          "rate_now": 2.0,
+          "rate_prior": 7.0
+        },
+        {
+          "line": 229,
+          "description": "Pari-mutuel net receipts",
+          "group": "core/services",
+          "weight_pct": 0.03,
+          "rate_now": 1.9,
+          "rate_prior": 3.1
+        }
+      ]
+    },
+    "12m": {
+      "entered_count": 23,
+      "exited_count": 10,
+      "entered_weight_pct": 8.6,
+      "exited_weight_pct": 3.1,
+      "entered": [
+        {
+          "line": 159,
+          "description": "Tenant-occupied, including landlord durables",
+          "group": "core/services",
+          "weight_pct": 3.45,
+          "rate_now": 3.0,
+          "rate_prior": 2.9
+        },
+        {
+          "line": 106,
+          "description": "Women's and girls' clothing (10)",
+          "group": "core/goods",
+          "weight_pct": 1.22,
+          "rate_now": 3.1,
+          "rate_prior": 2.1
+        },
+        {
+          "line": 95,
+          "description": "Food products, not elsewhere classified",
+          "group": "food/goods",
+          "weight_pct": 1.15,
+          "rate_now": 3.3,
+          "rate_prior": 2.1
+        },
+        {
+          "line": 299,
+          "description": "Legal services",
+          "group": "core/services",
+          "weight_pct": 0.8,
+          "rate_now": 5.5,
+          "rate_prior": 2.6
+        },
+        {
+          "line": 271,
+          "description": "Life insurance (110)",
+          "group": "core/services",
+          "weight_pct": 0.57,
+          "rate_now": 4.0,
+          "rate_prior": 2.9
+        },
+        {
+          "line": 215,
+          "description": "Live entertainment, excluding sports",
+          "group": "core/services",
+          "weight_pct": 0.32,
+          "rate_now": 3.3,
           "rate_prior": 1.9
         },
         {
@@ -260,284 +430,130 @@
           "description": "Televisions",
           "group": "core/goods",
           "weight_pct": 0.17,
-          "rate_now": 6.2,
-          "rate_prior": 1.9
-        },
-        {
-          "line": 232,
-          "description": "Package tours",
-          "group": "core/services",
-          "weight_pct": 0.12,
-          "rate_now": 4.4,
-          "rate_prior": 1.5
-        }
-      ],
-      "exited": [
-        {
-          "line": 159,
-          "description": "Tenant-occupied, including landlord durables",
-          "group": "core/services",
-          "weight_pct": 3.45,
-          "rate_now": 2.8,
-          "rate_prior": 3.5
-        },
-        {
-          "line": 170,
-          "description": "Electricity (27)",
-          "group": "energy/services",
-          "weight_pct": 1.29,
-          "rate_now": 1.4,
-          "rate_prior": 3.8
-        },
-        {
-          "line": 50,
-          "description": "Computer software and accessories",
-          "group": "core/goods",
-          "weight_pct": 1.12,
-          "rate_now": 1.0,
-          "rate_prior": 10.4
-        },
-        {
-          "line": 189,
-          "description": "Proprietary and government nursing homes",
-          "group": "core/services",
-          "weight_pct": 0.92,
-          "rate_now": 2.3,
-          "rate_prior": 4.5
-        },
-        {
-          "line": 250,
-          "description": "Hotels and motels",
-          "group": "core/services",
-          "weight_pct": 0.72,
-          "rate_now": -0.1,
-          "rate_prior": 4.2
-        },
-        {
-          "line": 64,
-          "description": "Jewelry",
-          "group": "core/goods",
-          "weight_pct": 0.41,
-          "rate_now": 2.7,
-          "rate_prior": 6.4
-        },
-        {
-          "line": 77,
-          "description": "Cereals",
-          "group": "food/goods",
-          "weight_pct": 0.36,
-          "rate_now": 0.4,
-          "rate_prior": 3.4
-        },
-        {
-          "line": 188,
-          "description": "Nonprofit nursing homes' services to households",
-          "group": "core/services",
-          "weight_pct": 0.32,
-          "rate_now": 2.3,
-          "rate_prior": 4.5
-        },
-        {
-          "line": 332,
-          "description": "Other household services",
-          "group": "core/services",
-          "weight_pct": 0.19,
-          "rate_now": 1.3,
-          "rate_prior": 16.0
-        },
-        {
-          "line": 144,
-          "description": "Stationery and miscellaneous printed materials",
-          "group": "core/goods",
-          "weight_pct": 0.15,
-          "rate_now": 2.7,
-          "rate_prior": 9.5
+          "rate_now": 3.8,
+          "rate_prior": 2.1
         },
         {
           "line": 86,
           "description": "Fresh milk",
           "group": "food/goods",
           "weight_pct": 0.14,
-          "rate_now": 2.1,
-          "rate_prior": 5.9
+          "rate_now": 4.0,
+          "rate_prior": 2.4
         },
         {
-          "line": 155,
-          "description": "Tenant-occupied mobile homes",
+          "line": 306,
+          "description": "Funeral and burial services",
           "group": "core/services",
-          "weight_pct": 0.07,
-          "rate_now": 2.8,
-          "rate_prior": 3.5
-        }
-      ]
-    },
-    "12m": {
-      "entered_count": 15,
-      "exited_count": 8,
-      "entered_weight_pct": 6.3,
-      "exited_weight_pct": 8.3,
-      "entered": [
+          "weight_pct": 0.14,
+          "rate_now": 3.1,
+          "rate_prior": 2.9
+        },
         {
-          "line": 342,
-          "description": "Final consumption expenditures of nonprofit institutions serving households (NPISHs) (132)",
+          "line": 136,
+          "description": "Miscellaneous household products",
+          "group": "core/goods",
+          "weight_pct": 0.1,
+          "rate_now": 5.7,
+          "rate_prior": 3.0
+        },
+        {
+          "line": 217,
+          "description": "Museums and libraries",
           "group": "core/services",
-          "weight_pct": 3.1,
-          "rate_now": 3.5,
+          "weight_pct": 0.08,
+          "rate_now": 3.3,
           "rate_prior": 1.9
+        },
+        {
+          "line": 46,
+          "description": "Video discs, tapes, and permanent digital downloads",
+          "group": "core/goods",
+          "weight_pct": 0.07,
+          "rate_now": 6.2,
+          "rate_prior": -2.4
+        }
+      ],
+      "exited": [
+        {
+          "line": 189,
+          "description": "Proprietary and government nursing homes",
+          "group": "core/services",
+          "weight_pct": 0.92,
+          "rate_now": 2.9,
+          "rate_prior": 3.1
         },
         {
           "line": 52,
           "description": "Sporting equipment, supplies, guns, and ammunition (part of 80)",
           "group": "core/goods",
-          "weight_pct": 0.61,
-          "rate_now": 3.2,
-          "rate_prior": 2.8
-        },
-        {
-          "line": 212,
-          "description": "Amusement parks, campgrounds, and related recreational services",
-          "group": "core/services",
-          "weight_pct": 0.41,
-          "rate_now": 3.1,
-          "rate_prior": 1.3
-        },
-        {
-          "line": 129,
-          "description": "Flowers, seeds, and potted plants",
-          "group": "core/goods",
-          "weight_pct": 0.38,
-          "rate_now": 5.2,
-          "rate_prior": 2.8
+          "weight_pct": 0.62,
+          "rate_now": 2.7,
+          "rate_prior": 3.2
         },
         {
           "line": 139,
           "description": "Cosmetic / perfumes / bath / nail preparations and implements",
           "group": "core/goods",
           "weight_pct": 0.36,
-          "rate_now": 3.1,
-          "rate_prior": 1.4
+          "rate_now": 3.0,
+          "rate_prior": 3.1
         },
         {
-          "line": 92,
-          "description": "Vegetables (fresh)",
-          "group": "food/goods",
-          "weight_pct": 0.31,
-          "rate_now": 5.9,
-          "rate_prior": 2.8
-        },
-        {
-          "line": 70,
-          "description": "Luggage and similar personal items (part of 119)",
-          "group": "core/goods",
-          "weight_pct": 0.25,
-          "rate_now": 4.1,
-          "rate_prior": 2.9
-        },
-        {
-          "line": 93,
-          "description": "Processed fruits and vegetables",
-          "group": "food/goods",
-          "weight_pct": 0.22,
-          "rate_now": 3.1,
-          "rate_prior": 2.7
-        },
-        {
-          "line": 216,
-          "description": "Spectator sports",
+          "line": 188,
+          "description": "Nonprofit nursing homes' services to households",
           "group": "core/services",
-          "weight_pct": 0.22,
-          "rate_now": 3.9,
-          "rate_prior": 1.2
+          "weight_pct": 0.32,
+          "rate_now": 2.9,
+          "rate_prior": 3.1
         },
         {
-          "line": 324,
-          "description": "Social advocacy and civic and social organizations",
+          "line": 219,
+          "description": "Cable, satellite, and other live television services",
+          "group": "core/services",
+          "weight_pct": 0.29,
+          "rate_now": 2.4,
+          "rate_prior": 3.5
+        },
+        {
+          "line": 301,
+          "description": "Tax preparation and other related services",
+          "group": "core/services",
+          "weight_pct": 0.24,
+          "rate_now": 2.0,
+          "rate_prior": 3.3
+        },
+        {
+          "line": 332,
+          "description": "Other household services",
+          "group": "core/services",
+          "weight_pct": 0.19,
+          "rate_now": 2.5,
+          "rate_prior": 4.0
+        },
+        {
+          "line": 197,
+          "description": "Motor vehicle rental",
           "group": "core/services",
           "weight_pct": 0.13,
-          "rate_now": 3.1,
-          "rate_prior": 2.9
-        },
-        {
-          "line": 232,
-          "description": "Package tours",
-          "group": "core/services",
-          "weight_pct": 0.12,
-          "rate_now": 3.1,
-          "rate_prior": 1.3
-        },
-        {
-          "line": 321,
-          "description": "Vocational rehabilitation services",
-          "group": "core/services",
-          "weight_pct": 0.07,
-          "rate_now": 3.6,
-          "rate_prior": 2.6
-        }
-      ],
-      "exited": [
-        {
-          "line": 184,
-          "description": "Nonprofit hospitals' services to households",
-          "group": "core/services",
-          "weight_pct": 5.11,
-          "rate_now": 2.5,
-          "rate_prior": 3.3
-        },
-        {
-          "line": 186,
-          "description": "Government hospitals",
-          "group": "core/services",
-          "weight_pct": 1.58,
-          "rate_now": 2.5,
-          "rate_prior": 3.3
-        },
-        {
-          "line": 185,
-          "description": "Proprietary hospitals",
-          "group": "core/services",
-          "weight_pct": 0.87,
-          "rate_now": 2.5,
-          "rate_prior": 3.3
-        },
-        {
-          "line": 77,
-          "description": "Cereals",
-          "group": "food/goods",
-          "weight_pct": 0.36,
-          "rate_now": 1.4,
+          "rate_now": 0.2,
           "rate_prior": 3.2
         },
         {
-          "line": 28,
-          "description": "Window coverings",
+          "line": 69,
+          "description": "Educational books (96)",
           "group": "core/goods",
-          "weight_pct": 0.16,
-          "rate_now": 2.5,
-          "rate_prior": 5.4
+          "weight_pct": 0.04,
+          "rate_now": 3.0,
+          "rate_prior": 3.5
         },
         {
-          "line": 97,
-          "description": "Coffee, tea, and other beverage materials",
-          "group": "food/goods",
-          "weight_pct": 0.12,
-          "rate_now": 1.2,
-          "rate_prior": 5.0
-        },
-        {
-          "line": 331,
-          "description": "Repair of household appliances",
-          "group": "core/services",
-          "weight_pct": 0.05,
-          "rate_now": 0.9,
-          "rate_prior": 8.6
-        },
-        {
-          "line": 330,
-          "description": "Repair of furniture, furnishings, and floor coverings",
-          "group": "core/services",
+          "line": 16,
+          "description": "Employee reimbursement",
+          "group": "core/goods",
           "weight_pct": 0.01,
-          "rate_now": 0.9,
-          "rate_prior": 8.6
+          "rate_now": 0.2,
+          "rate_prior": 3.2
         }
       ]
     }
@@ -547,101 +563,92 @@
       "line": 162,
       "description": "Owner-occupied stationary homes",
       "group": "core/services",
-      "weight_pct": 11.17,
-      "rate_now": 3.4,
-      "rate_prior": 3.3
+      "weight_pct": 11.19,
+      "rate_now": 3.5,
+      "rate_prior": 3.4
+    },
+    {
+      "line": 159,
+      "description": "Tenant-occupied, including landlord durables",
+      "group": "core/services",
+      "weight_pct": 3.45,
+      "rate_now": 3.0,
+      "rate_prior": 2.9
     },
     {
       "line": 342,
       "description": "Final consumption expenditures of nonprofit institutions serving households (NPISHs) (132)",
       "group": "core/services",
-      "weight_pct": 3.1,
-      "rate_now": 3.5,
-      "rate_prior": 1.9
+      "weight_pct": 3.09,
+      "rate_now": 4.6,
+      "rate_prior": 4.3
     },
     {
       "line": 242,
       "description": "Meals at limited service eating places",
       "group": "core/services",
-      "weight_pct": 2.56,
-      "rate_now": 3.5,
-      "rate_prior": 3.2
+      "weight_pct": 2.59,
+      "rate_now": 3.6,
+      "rate_prior": 3.5
     },
     {
       "line": 243,
       "description": "Meals at other eating places",
       "group": "core/services",
-      "weight_pct": 2.33,
-      "rate_now": 4.1,
-      "rate_prior": 3.8
+      "weight_pct": 2.36,
+      "rate_now": 4.2,
+      "rate_prior": 4.1
     },
     {
       "line": 115,
       "description": "Gasoline and other motor fuel",
       "group": "energy/goods",
-      "weight_pct": 2.18,
-      "rate_now": 37.8,
-      "rate_prior": 35.0
+      "weight_pct": 2.03,
+      "rate_now": 23.2,
+      "rate_prior": 37.8
     },
     {
       "line": 268,
       "description": "Portfolio management and investment advice services",
       "group": "core/services",
-      "weight_pct": 1.66,
-      "rate_now": 7.2,
-      "rate_prior": 8.2
-    },
-    {
-      "line": 192,
-      "description": "Motor vehicle maintenance and repair (60)",
-      "group": "core/services",
-      "weight_pct": 1.33,
-      "rate_now": 6.1,
-      "rate_prior": 5.8
+      "weight_pct": 1.65,
+      "rate_now": 5.5,
+      "rate_prior": 6.4
     },
     {
       "line": 180,
       "description": "Specialty outpatient care facilities and health and allied services",
       "group": "core/services",
-      "weight_pct": 1.32,
+      "weight_pct": 1.34,
       "rate_now": 4.7,
-      "rate_prior": 4.6
+      "rate_prior": 4.7
     },
     {
       "line": 170,
       "description": "Electricity (27)",
       "group": "energy/services",
-      "weight_pct": 1.29,
-      "rate_now": 4.2,
-      "rate_prior": 4.4
+      "weight_pct": 1.28,
+      "rate_now": 3.7,
+      "rate_prior": 4.2
     },
     {
       "line": 255,
       "description": "Commercial banks",
       "group": "core/services",
-      "weight_pct": 1.23,
-      "rate_now": 5.9,
-      "rate_prior": 5.4
+      "weight_pct": 1.26,
+      "rate_now": 7.5,
+      "rate_prior": 7.3
     }
   ],
   "trend_last_13_months": [
-    {
-      "month": "2025-10",
-      "components": 222,
-      "share_6m": 41.9,
-      "share_12m": 43.2,
-      "share_3m": 44.6,
-      "wshare_6m": 46.8,
-      "wshare_12m": 52.0
-    },
     {
       "month": "2025-11",
       "components": 222,
       "share_6m": 42.8,
       "share_12m": 42.8,
       "share_3m": 36.5,
-      "wshare_6m": 36.6,
-      "wshare_12m": 48.1
+      "wshare_6m": 36.4,
+      "wshare_12m": 48.2
     },
     {
       "month": "2025-12",
@@ -649,7 +656,7 @@
       "share_6m": 46.8,
       "share_12m": 45.9,
       "share_3m": 44.1,
-      "wshare_6m": 39.5,
+      "wshare_6m": 39.3,
       "wshare_12m": 48.8
     },
     {
@@ -658,8 +665,8 @@
       "share_6m": 46.4,
       "share_12m": 47.7,
       "share_3m": 45.9,
-      "wshare_6m": 46.3,
-      "wshare_12m": 52.3
+      "wshare_6m": 46.1,
+      "wshare_12m": 52.4
     },
     {
       "month": "2026-02",
@@ -668,7 +675,7 @@
       "share_12m": 51.4,
       "share_3m": 54.5,
       "wshare_6m": 39.6,
-      "wshare_12m": 48.8
+      "wshare_12m": 48.9
     },
     {
       "month": "2026-03",
@@ -676,7 +683,7 @@
       "share_6m": 51.8,
       "share_12m": 54.1,
       "share_3m": 49.5,
-      "wshare_6m": 45.8,
+      "wshare_6m": 45.7,
       "wshare_12m": 59.4
     },
     {
@@ -685,7 +692,7 @@
       "share_6m": 53.6,
       "share_12m": 53.2,
       "share_3m": 49.1,
-      "wshare_6m": 54.1,
+      "wshare_6m": 54.2,
       "wshare_12m": 59.7
     },
     {
@@ -703,7 +710,7 @@
       "share_6m": 50.0,
       "share_12m": 52.3,
       "share_3m": 39.2,
-      "wshare_6m": 61.9,
+      "wshare_6m": 61.8,
       "wshare_12m": 60.2
     },
     {
@@ -712,8 +719,8 @@
       "share_6m": 48.6,
       "share_12m": 50.9,
       "share_3m": 41.4,
-      "wshare_6m": 62.1,
-      "wshare_12m": 59.8
+      "wshare_6m": 62.0,
+      "wshare_12m": 59.7
     },
     {
       "month": "2026-08",
@@ -721,26 +728,35 @@
       "share_6m": 43.2,
       "share_12m": 52.3,
       "share_3m": 39.2,
-      "wshare_6m": 54.4,
+      "wshare_6m": 54.2,
       "wshare_12m": 59.9
     },
     {
       "month": "2026-09",
       "components": 222,
-      "share_6m": 45.5,
+      "share_6m": 45.0,
       "share_12m": 47.7,
       "share_3m": 46.8,
-      "wshare_6m": 58.1,
-      "wshare_12m": 57.5
+      "wshare_6m": 57.8,
+      "wshare_12m": 57.3
     },
     {
       "month": "2026-10",
       "components": 222,
-      "share_6m": 44.6,
-      "share_12m": 50.9,
+      "share_6m": 43.7,
+      "share_12m": 50.0,
       "share_3m": 55.0,
-      "wshare_6m": 52.6,
-      "wshare_12m": 55.5
+      "wshare_6m": 44.8,
+      "wshare_12m": 55.2
+    },
+    {
+      "month": "2026-11",
+      "components": 222,
+      "share_6m": 45.0,
+      "share_12m": 55.9,
+      "share_3m": 51.8,
+      "wshare_6m": 44.7,
+      "wshare_12m": 60.7
     }
   ]
 }
