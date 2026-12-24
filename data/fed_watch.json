@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-23T23:57:34Z",
-  "as_of_date_et": "2026-12-23",
+  "generated_utc": "2026-12-24T23:42:20Z",
+  "as_of_date_et": "2026-12-24",
   "source": "federalreserve.gov",
   "errors": {},
   "recent_appearances_14d": [],
@@ -58,6 +58,6 @@
     }
   ],
   "fomc_meetings_parsed": 59,
-  "days_to_next_fomc": 33,
+  "days_to_next_fomc": 32,
   "status": "ok"
 }
