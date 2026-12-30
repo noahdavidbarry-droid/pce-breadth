@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-29T02:46:26Z",
-  "as_of_date_et": "2026-12-28",
+  "generated_utc": "2026-12-30T00:56:13Z",
+  "as_of_date_et": "2026-12-29",
   "source": "federalreserve.gov",
   "errors": {},
   "recent_appearances_14d": [],
@@ -9,11 +9,11 @@
   "warsh_testimony_90d": [],
   "press_releases_7d": [
     {
-      "date": "2026-12-21",
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "date": "2026-12-29",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "description": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "category": "Banking and Consumer Regulatory Policy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
     }
   ],
   "next_fomc_meetings": [
@@ -37,6 +37,6 @@
     }
   ],
   "fomc_meetings_parsed": 59,
-  "days_to_next_fomc": 28,
+  "days_to_next_fomc": 27,
   "status": "ok"
 }
