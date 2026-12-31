@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-30T01:12:28Z",
-  "as_of_date_et": "2026-12-29",
+  "generated_utc": "2026-12-31T00:36:19Z",
+  "as_of_date_et": "2026-12-30",
   "source": "federalreserve.gov",
   "errors": {},
   "recent_appearances_14d": [],
@@ -8,6 +8,13 @@
   "warsh_speeches_30d": [],
   "warsh_testimony_90d": [],
   "press_releases_7d": [
+    {
+      "date": "2026-12-30",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "description": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "category": "Monetary Policy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    },
     {
       "date": "2026-12-29",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -37,6 +44,6 @@
     }
   ],
   "fomc_meetings_parsed": 59,
-  "days_to_next_fomc": 27,
+  "days_to_next_fomc": 26,
   "status": "ok"
 }
