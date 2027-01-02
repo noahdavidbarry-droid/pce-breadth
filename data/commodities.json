@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T01:13:07Z",
+  "generated_utc": "2027-01-02T00:54:14Z",
   "status": "ok",
   "stale_instruments": [],
   "missing_instruments": [],
@@ -59,12 +59,12 @@
     "rbob": {
       "label": "RBOB Gasoline",
       "unit": "$/gal",
-      "price": 2.4996,
+      "price": 2.5108,
       "prev_close": 2.3985,
-      "change_pct": 4.22,
+      "change_pct": 4.68,
       "as_of": "2026-12-31",
       "price_type": "settle",
-      "contract": "RBOB Gas (Jan'27)",
+      "contract": "RBOB Gas (Feb'27)",
       "source": "cnbc",
       "prev_source": "history",
       "stale": false
@@ -72,25 +72,25 @@
     "heating_oil": {
       "label": "Heating Oil",
       "unit": "$/gal",
-      "price": 3.1286,
+      "price": 3.1484,
       "prev_close": 2.9876,
-      "change_pct": 4.72,
+      "change_pct": 5.38,
       "as_of": "2026-12-31",
       "price_type": "settle",
-      "contract": "ULSD Heating Oil (Jan'27)",
+      "contract": "ULSD Heating Oil (Feb'27)",
       "source": "cnbc",
       "prev_source": "history",
       "stale": false
     }
   },
   "crack_321": {
-    "value": 32.92,
+    "value": 33.51,
     "prev": 32.62,
-    "change": 0.29,
+    "change": 0.89,
     "unit": "$/bbl",
     "formula": "(2*RBOB*42 + 1*HO*42 - 3*WTI) / 3",
     "direction": "widening",
-    "change_pct": 0.89,
+    "change_pct": 2.73,
     "stale": false
   },
   "context": {
@@ -105,7 +105,7 @@
       "soybeans": 85.0,
       "wheat": 17.0,
       "wti": 36.0,
-      "rbob": 30.0,
+      "rbob": 31.0,
       "heating_oil": 22.0,
       "crack_321": 22.0,
       "grain_index": 33.0
@@ -115,10 +115,10 @@
       75.31
     ],
     "grain_index_chg_20d_pct": -3.82,
-    "crack_chg_20d_usd": -4.43,
+    "crack_chg_20d_usd": -3.84,
     "grain_move_z": -0.68,
-    "crack_move_z": -0.45,
-    "divergence_z": -0.23,
+    "crack_move_z": -0.4,
+    "divergence_z": -0.28,
     "divergence_flag": false,
     "divergence_note": "Each side's 20-trading-day move is scored against its own past-year distribution (grain index in %, crack spread in $/bbl). divergence_z = grain_move_z - crack_move_z: positive = grains running hotter than refining margins (ag-led pressure), negative = energy-led. |divergence_z| >= 2 is flagged.",
     "corr_60d_daily_changes": 0.05
